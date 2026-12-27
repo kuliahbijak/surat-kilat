@@ -1,0 +1,21 @@
+{
+  "name": "SuratKilat E-SURAT",
+  "short_name": "SuratKilat",
+  "description": "Persuratan resmi, disposisi digital, dan arsip surat.",
+  "lang": "id",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F3E8",
+  "theme_color": "#2B4ACB",
+  "icons": [
+    { "src": "img/ikon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/ikon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/ikon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Catat surat masuk", "url": "./index.html#/masuk/catat" },
+    { "name": "Disposisi", "url": "./index.html#/disposisi" }
+  ]
+}
